@@ -302,21 +302,8 @@ iframe[src*="vimeo.com"] {
     height: auto;
 }
 
-/* 高亮图 */
-#page-header.full_page {
-    filter: brightness(1.30);
-}
 /* 全站背景壁纸 */
-body {
-    background-image: url('/img/laoba.png') !important;
-    background-attachment: fixed !important;
-    background-position: center center !important;
-    background-size: cover !important;
-    background-repeat: no-repeat !important;
-}
-
 #web_bg {
-    background-image: url('/img/laoba.png') !important;
     background-attachment: fixed !important;
     background-position: center center !important;
     background-size: cover !important;
